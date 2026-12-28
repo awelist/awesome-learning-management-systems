@@ -1,41 +1,65 @@
-doc "Awesome Name" {
+doc "Awesome Learning Management Systems" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of learning management systems (LMS) for delivering, managing, and tracking educational and training programs across academic, corporate, and independent learning environments.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Open Source LMS" {
+    | Open-source platforms offering flexibility, customization, and self-hosting capabilities.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Moodle](https://moodle.org/) — Open-source LMS widely used by educational institutions globally.
+    | - [Open edX](https://open.edx.org/) — Open-source platform for building online learning experiences.
+    | - [Chamilo](https://chamilo.org/) — Open-source LMS focused on accessibility and ease of use.
+    | - [Canvas LMS (Open Source)](https://github.com/instructure/canvas-lms) — Open-source version of Canvas for self-hosting.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Cloud-Based LMS" {
+    | Hosted LMS platforms offering ease of deployment and scalability.
+    |
+    | - [Canvas LMS](https://www.instructure.com/canvas) — Cloud-based LMS used by schools and universities.
+    | - [Google Classroom](https://classroom.google.com/) — Platform for managing assignments and classroom workflows.
+    | - [Schoology](https://www.schoology.com/) — LMS platform for K-12 and higher education.
+    | - [Blackboard Learn](https://www.blackboard.com/) — Enterprise LMS for education institutions.
+  }
+
+  section "Corporate & Training LMS" {
+    | Platforms designed for employee training, compliance, and professional development.
+    |
+    | - [TalentLMS](https://www.talentlms.com/) — LMS for corporate training and employee development.
+    | - [Docebo](https://www.docebo.com/) — AI-powered learning platform for enterprise training.
+    | - [SAP Litmos](https://www.litmos.com/) — LMS for corporate training and compliance.
+    | - [Absorb LMS](https://www.absorblms.com/) — LMS for employee onboarding and learning programs.
+  }
+
+  section "Higher Education LMS" {
+    | Platforms commonly used in universities and academic institutions.
+    |
+    | - [Brightspace (D2L)](https://www.d2l.com/brightspace/) — LMS focused on higher education and personalized learning.
+    | - [Blackboard Learn](https://www.blackboard.com/) — LMS widely used in universities.
+    | - [Canvas LMS](https://www.instructure.com/canvas) — Popular LMS for higher education institutions.
+  }
+
+  section "Developer & API-First LMS" {
+    | Platforms and tools enabling integration, customization, and extensibility.
+    |
+    | - [Moodle Web Services](https://docs.moodle.org/dev/Web_services) — API layer for integrating Moodle with external systems.
+    | - [LearnWorlds](https://www.learnworlds.com/) — LMS platform with developer and integration capabilities.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome EdTech](https://github.com/brandonhimpfen/awesome-edtech) — Platforms and technologies for digital education systems.
+    | - [Awesome Online Learning](https://github.com/brandonhimpfen/awesome-online-learning) — Platforms and tools for self-paced and remote learning.
+    | - [Awesome Classroom Technology](https://github.com/brandonhimpfen/awesome-classroom-technology) — Tools and systems used in modern classrooms.
   }
 
   section "Contribute" {
@@ -45,17 +69,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
