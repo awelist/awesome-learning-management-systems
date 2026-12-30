@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of learning management systems (LMS) for delivering, managing, and tracking educational and training programs across academic, corporate, and independent learning environments.
 
@@ -61,9 +61,9 @@ Platforms and tools enabling integration, customization, and extensibility.
 
 ## Related Awesome Lists
 
-- [Awesome EdTech](https://github.com/brandonhimpfen/awesome-edtech) — Platforms and technologies for digital education systems.
-- [Awesome Online Learning](https://github.com/brandonhimpfen/awesome-online-learning) — Platforms and tools for self-paced and remote learning.
-- [Awesome Classroom Technology](https://github.com/brandonhimpfen/awesome-classroom-technology) — Tools and systems used in modern classrooms.
+- [Awesome EdTech](https://github.com/awelist/awesome-edtech) — Platforms and technologies for digital education systems.
+- [Awesome Online Learning](https://github.com/awelist/awesome-online-learning) — Platforms and tools for self-paced and remote learning.
+- [Awesome Classroom Technology](https://github.com/awelist/awesome-classroom-technology) — Tools and systems used in modern classrooms.
 
 ## Contribute
 
